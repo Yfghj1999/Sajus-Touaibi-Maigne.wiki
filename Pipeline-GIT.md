@@ -1,4 +1,4 @@
-# Découvertes de notre pipeline GIT
+# Découverte de notre pipeline GIT
 ## 1. Les branches
 
 Nous travaillons sur des branches différentes qui partent de main.
@@ -38,7 +38,7 @@ Exemple
 * J'assigne mes camarades en reviewer + éventuel TAG
 * J'applique des corrections éventuelles que l'on me demande
 * Lorsque tout le monde est ok, on peut merge et supprimer l'ancienne branche
-* Enfin je préviens mon équipe que main a évolué, et toute l'équipe doit 
+* Enfin je préviens mon équipe que main a évolué, et toute l'équipe doit :
 1. Pull le nouveau main
 2. Rebase la branche de travail actuelle sur le nouveau main (pour éviter les conflits lors des merges)
 
